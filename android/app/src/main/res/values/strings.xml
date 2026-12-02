@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">KiLivro</string>
+    <string name="title_activity_main">KiLivro</string>
+    <string name="package_name">br.fatec.kilivro</string>
+    <string name="custom_url_scheme">br.fatec.kilivro</string>
+</resources>
