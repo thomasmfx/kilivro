@@ -1,0 +1,56 @@
+.cartao-livro a {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--espaco);
+  padding: var(--espaco);
+  border-radius: var(--raio-container);
+  background-color: var(--cor-superficie);
+}
+
+.cartao-livro a:hover {
+  background-color: var(--cor-acento-claro);
+}
+
+/* largura em % e altura pela proporção: a capa acompanha a tela sem medida fixa (regra L2).
+   min-width: 0 porque, sem ele, a <img> não encolhe abaixo da largura original do arquivo */
+.cartao-livro .capa {
+  flex: 0 0 22%;
+  min-width: 0;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  border-radius: var(--raio-bloco);
+  background-color: var(--cor-neutro);
+}
+
+.cartao-livro .sem-capa {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 9px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--cor-texto-fraco);
+}
+
+.cartao-livro .dados {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.cartao-livro .nome {
+  margin: 0;
+  font-family: var(--fonte-texto);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.cartao-livro .meta {
+  margin: 0;
+  font-size: 11.5px;
+  color: var(--cor-texto-fraco);
+}

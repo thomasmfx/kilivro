@@ -1,0 +1,40 @@
+/* o <header id="navbar"> vem antes do <main> no HTML: order joga ele para o fim da coluna
+   e z-index evita que cartões com opacity (que vêm depois no DOM) sejam pintados por cima */
+.navbar-bottom {
+  order: 1;
+  position: sticky;
+  bottom: 0;
+  z-index: 1;
+  padding: 12px 20px 22px;
+  background-color: var(--cor-superficie);
+  border-top: var(--regua) solid var(--cor-borda);
+}
+
+#navbar .menu ul {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#navbar .menu li {
+  flex: 1;
+}
+
+#navbar .item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  font-size: 11.5px;
+  color: var(--cor-texto-fraco);
+}
+
+#navbar .item svg {
+  width: 20px;
+  height: 20px;
+}
+
+#navbar .item.ativo {
+  color: var(--cor-acento-escuro);
+  font-weight: 700;
+}

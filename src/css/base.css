@@ -1,0 +1,36 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Figtree:wght@400;600;700&display=swap");
+
+:root {
+  --fonte-titulo: "Bricolage Grotesque", "Figtree", system-ui, sans-serif;
+  --fonte-texto: "Figtree", system-ui, sans-serif;
+
+  --raio-container: 12px;
+  --raio-bloco: 10px;
+  --raio-controle: 9px;
+  --raio-etiqueta: 6px;
+  --regua: 2px;
+  --espaco: 14px;
+  --largura-tela: 420px;
+}
+
+body {
+  font-family: var(--fonte-texto);
+  font-size: 15px;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+  color: var(--cor-texto);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--fonte-titulo);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}

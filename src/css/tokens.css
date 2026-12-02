@@ -1,0 +1,18 @@
+:root {
+  --cor-fundo: #f7f6f6;
+  --cor-superficie: #eae9e9;
+  --cor-texto: #201e1d;
+  --cor-texto-fraco: #4b4848;
+  --cor-texto-sobre-acento: #ffffff;
+  --cor-borda: #d7d3d3;
+  --cor-neutro: #d7d3d3;
+
+  --cor-acento: #0496ff;
+  --cor-acento-claro: #e9f5ff;
+  --cor-acento-medio: #cbe7ff;
+  --cor-acento-escuro: #0061ab;
+  --cor-acento-profundo: #00497f;
+
+  --cor-ambar: #ffbc42;
+  --cor-ambar-medio: #ffedcb;
+}
