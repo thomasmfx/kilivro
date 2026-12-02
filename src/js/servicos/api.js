@@ -68,3 +68,21 @@ export async function buscarLivros(termo) {
     const dados = await requisitar(`${URL_BUSCA}?${parametros}`);
     return converterLista(dados);
 }
+
+
+export function converterDetalhe(doc) {
+    return {
+        ...converterLivro(doc),
+        paginas: doc.number_of_pages_median ?? null,
+        assuntos: doc.subject ?? []
+    };
+}
+
+export async function buscarLivro(id) {
+    const parametros = new URLSearchParams({
+        q: `key:/works/${id}`,
+        fields: "key,title,author_name,first_publish_year,cover_i,subject,number_of_pages_median"
+    });
+    const dados = await requisitar(`${URL_BUSCA}?${parametros}`);
+    return dados.numFound === 0 || !dados.docs?.length ? null : converterDetalhe(dados.docs[0]);
+}
