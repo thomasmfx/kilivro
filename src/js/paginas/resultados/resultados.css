@@ -1,0 +1,19 @@
+.filtro-capa {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 var(--espaco) 14px;
+  font-size: 13px;
+  color: var(--cor-texto);
+  cursor: pointer;
+}
+
+.filtro-capa input {
+  accent-color: var(--cor-acento);
+}
+
+.lista-livros {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
