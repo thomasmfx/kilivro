@@ -1,0 +1,19 @@
+.sobre {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 8px;
+  font-size: 14px;
+}
+
+.sobre h2 {
+  margin-top: 10px;
+  font-size: 17px;
+}
+
+.sobre a {
+  color: var(--cor-acento-escuro);
+  font-weight: 600;
+  text-decoration: underline;
+  overflow-wrap: anywhere;
+}
