@@ -6,8 +6,8 @@
 }
 
 .botao-redondo {
-  width: 38px;
-  height: 38px;
+  padding: 10px;
+  aspect-ratio: 1;
   flex: none;
   display: flex;
   align-items: center;
