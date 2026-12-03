@@ -6,7 +6,7 @@ function Inicio(app) {
         <section class="conteudo inicio">
             <p>Que livros existem sobre o assunto que eu quero?</p>
             <form class="formulario-busca">
-                <label for="termo-busca">Busque um assunto, t?tulo ou autor</label>
+                <label for="termo-busca">Busque um assunto, título ou autor</label>
                 <input id="termo-busca" name="termo" type="search" required placeholder="Ex.: astronomia">
                 <button type="submit">Buscar livros</button>
             </form>
@@ -19,4 +19,4 @@ function Inicio(app) {
     });
 }
 
-export default { url: "#/inicio", label: "In?cio", icon: "house", pagina: Inicio };
+export default { url: "#/inicio", label: "Início", icon: "house", pagina: Inicio };

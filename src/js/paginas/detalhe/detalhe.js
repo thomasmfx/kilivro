@@ -22,7 +22,7 @@ function Detalhe(app, parametros) {
             const livro = await buscarLivro(id);
             if (!aindaEstaNaTela()) return;
             if (!livro) {
-                conteudo.innerHTML = Vazio("Livro n?o encontrado.");
+                conteudo.innerHTML = Vazio("Livro não encontrado.");
                 return;
             }
             let favorito = false;
@@ -36,13 +36,13 @@ function Detalhe(app, parametros) {
             const capa = livro.capa
                 ? `<img class="detalhe-capa" src="${escapar(livro.capa)}" alt="Capa de ${escapar(livro.titulo)}">`
                 : `<div class="detalhe-capa detalhe-sem-capa">Sem capa</div>`;
-            const assuntos = livro.assuntos.length ? livro.assuntos.map(escapar).join(", ") : "N?o informados";
+            const assuntos = livro.assuntos.length ? livro.assuntos.map(escapar).join(", ") : "Não informados";
             conteudo.innerHTML = `
                 ${capa}
                 <h2>${escapar(livro.titulo)}</h2>
                 <p><strong>Autores:</strong> ${escapar(livro.autores)}</p>
-                <p><strong>Ano:</strong> ${escapar(livro.ano ?? "N?o informado")}</p>
-                <p><strong>P?ginas:</strong> ${escapar(livro.paginas ?? "N?o informadas")}</p>
+                <p><strong>Ano:</strong> ${escapar(livro.ano ?? "Não informado")}</p>
+                <p><strong>Páginas:</strong> ${escapar(livro.paginas ?? "Não informadas")}</p>
                 <p><strong>Assuntos:</strong> ${assuntos}</p>
                 <button class="botao-favorito" type="button"></button>
                 <p class="mensagem-favoritos" role="status"></p>
@@ -55,7 +55,7 @@ function Detalhe(app, parametros) {
             }
             atualizarBotao();
             if (erroFavoritos) {
-                mensagem.textContent = "N?o foi poss?vel acessar os favoritos. Recarregue a tela para tentar novamente.";
+                mensagem.textContent = "Não foi possível acessar os favoritos. Recarregue a tela para tentar novamente.";
                 botao.disabled = true;
             }
             botao.addEventListener("click", async () => {
@@ -67,7 +67,7 @@ function Detalhe(app, parametros) {
                     atualizarBotao();
                     mensagem.textContent = favorito ? "Livro salvo nos favoritos." : "Livro removido dos favoritos.";
                 } catch {
-                    mensagem.textContent = "N?o foi poss?vel alterar os favoritos. Tente novamente.";
+                    mensagem.textContent = "Não foi possível alterar os favoritos. Tente novamente.";
                 } finally {
                     botao.disabled = false;
                 }
@@ -75,7 +75,7 @@ function Detalhe(app, parametros) {
             createIcons({ icons });
         } catch (erro) {
             if (!aindaEstaNaTela()) return;
-            conteudo.innerHTML = erro.tipo === "sem-internet" ? SemInternet(null) : Erro(escapar(erro.message || "N?o foi poss?vel carregar o livro."));
+            conteudo.innerHTML = erro.tipo === "sem-internet" ? SemInternet(null) : Erro(escapar(erro.message || "Não foi possível carregar o livro."));
             conteudo.querySelector('[data-acao="tentar-de-novo"]')?.addEventListener("click", carregar);
         }
     }

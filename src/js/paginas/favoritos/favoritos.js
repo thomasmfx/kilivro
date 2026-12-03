@@ -18,7 +18,7 @@ function Favoritos(app) {
             const livros = await listarFavoritos();
             if (!conteudo.isConnected) return;
             if (!livros.length) {
-                conteudo.innerHTML = Vazio("Voc? ainda n?o salvou nenhum livro.");
+                conteudo.innerHTML = Vazio("Você ainda não salvou nenhum livro.");
                 return;
             }
             const cartoes = livros.map(livro => CartaoLivro({
@@ -32,7 +32,7 @@ function Favoritos(app) {
             conteudo.innerHTML = `<ul class="lista-favoritos">${cartoes}</ul>`;
         } catch {
             if (!conteudo.isConnected) return;
-            conteudo.innerHTML = Erro("N?o foi poss?vel carregar os favoritos.");
+            conteudo.innerHTML = Erro("Não foi possível carregar os favoritos.");
             conteudo.querySelector('[data-acao="tentar-de-novo"]').addEventListener("click", carregar);
         }
     }
