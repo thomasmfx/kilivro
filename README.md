@@ -13,7 +13,7 @@ O esqueleto parte do KiOferta (Desafio 1): a pasta `dadosMockados/` saiu e entro
 - **Detalhe:** capa, autores, ano, páginas, edições, nota, sinopse, assuntos, "Mais deste autor" e a escolha "Quero ler / Lendo / Lido".
 - **Autor:** foto, anos de vida, biografia e os livros mais procurados.
 - **Favoritos (Minha estante):** os livros salvos no aparelho, separados por estado de leitura.
-- **Sobre:** origem dos dados, links da API e hora da última atualização.
+- **Sobre:** origem dos dados e links da API.
 - **Sem internet:** cada busca e cada estante mostram a última resposta guardada com o aviso "dados de 14h32"; o Detalhe usa o livro que já estava numa lista guardada ou na estante.
 
 ## Como rodar

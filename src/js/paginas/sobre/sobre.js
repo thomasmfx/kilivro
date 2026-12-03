@@ -1,18 +1,5 @@
 import "./sobre.css";
 import logo from "../../../assets/imgs/logo.svg";
-import { formatarHora } from "../../componentes/estados.js";
-import { ultimaAtualizacao } from "../../servicos/cache.js";
-
-function textoDaAtualizacao() {
-    const momento = ultimaAtualizacao();
-
-    if (!momento) {
-        return "Nenhuma busca foi feita neste aparelho ainda.";
-    }
-
-    const dia = new Date(momento).toLocaleDateString("pt-BR");
-    return `A última resposta chegou da API em ${dia}, às ${formatarHora(momento)}.`;
-}
 
 function Sobre(app) {
     app.innerHTML = `
@@ -22,6 +9,7 @@ function Sobre(app) {
             <p class="texto-fraco">Que livros existem sobre o assunto que eu quero?</p>
         </header>
 
+        <div class="sobre-pagina">
         <section class="conteudo sobre">
             <section class="bloco">
                 <h2 class="secao-titulo">De onde vêm os dados</h2>
@@ -37,22 +25,9 @@ function Sobre(app) {
                 <p class="texto-fraco">A sua estante não vem da API: fica guardada no próprio aparelho, com o Preferences do Capacitor.</p>
             </section>
 
-            <section class="bloco">
-                <h2 class="secao-titulo">Última atualização</h2>
-                <p id="ultima-atualizacao">${textoDaAtualizacao()}</p>
-                <p class="texto-fraco">
-                    Sem internet, o app mostra a última resposta guardada de cada busca e de cada estante,
-                    com a hora em que ela chegou.
-                </p>
-            </section>
-
-            <p class="sobre-creditos">
-                Feito por Thomas Moisés Fernandes e Andrey Marques Alves Menezes<br>
-                Fatec Mogi das Cruzes · Programação para Dispositivos Móveis
-            </p>
         </section>
+        </div>
     `;
-
 }
 
 export default {
