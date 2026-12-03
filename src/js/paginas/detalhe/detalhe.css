@@ -1,7 +1,142 @@
-.detalhe { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; padding-top: 12px; }
-.detalhe-capa { align-self: center; max-width: 55%; aspect-ratio: 2 / 3; object-fit: cover; border-radius: var(--raio-bloco); background: var(--cor-neutro); }
-.detalhe-sem-capa { display: flex; align-items: center; justify-content: center; align-self: center; padding: 40px; color: var(--cor-texto-fraco); }
-.detalhe p { overflow-wrap: anywhere; }
-.botao-favorito { padding: 12px 18px; border: 0; border-radius: var(--raio-controle); background: var(--cor-acento); color: var(--cor-texto-sobre-acento); font-weight: 700; cursor: pointer; }
-.botao-favorito:disabled { opacity: .6; cursor: wait; }
-.mensagem-favoritos { color: var(--cor-texto-fraco); }
+.detalhe {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+  padding: 0 var(--espaco) 28px;
+}
+
+.detalhe-topo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+}
+
+/* largura em % da tela: a capa grande acompanha o aparelho sem medida fixa (regra L2) */
+.detalhe-capa {
+  width: 46%;
+  margin-bottom: 12px;
+  box-shadow: 0 12px 24px var(--cor-sombra-forte);
+}
+
+.detalhe-capa .capa-titulo {
+  font-size: 17px;
+}
+
+.detalhe-titulo {
+  font-size: 28px;
+  font-stretch: 118%;
+  overflow-wrap: anywhere;
+}
+
+.detalhe-autores {
+  font-size: 15.5px;
+  color: var(--cor-texto-fraco);
+}
+
+.detalhe-autores a {
+  font-weight: 700;
+  color: var(--cor-texto);
+  text-decoration: underline;
+  text-decoration-color: var(--cor-acento);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+.detalhe-fichas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.pilula-nota {
+  border-color: var(--cor-mostarda);
+  background-color: var(--cor-ambar-medio);
+  color: var(--cor-ambar);
+  font-weight: 600;
+}
+
+.pilula-nota small {
+  font-weight: 500;
+  color: var(--cor-texto-fraco);
+}
+
+.detalhe-estante {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px;
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-container);
+  background-color: var(--cor-superficie);
+}
+
+.detalhe-rotulo {
+  font-family: var(--fonte-meta);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--cor-texto-fraco);
+}
+
+.escolhas {
+  display: flex;
+  gap: 6px;
+}
+
+.escolha {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 10px 4px;
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-controle);
+  background-color: var(--cor-fundo);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--cor-texto);
+  cursor: pointer;
+}
+
+.escolha svg {
+  width: 1.4em;
+  height: 1.4em;
+  color: var(--cor-acento-escuro);
+}
+
+.escolha:hover {
+  border-color: var(--cor-texto);
+}
+
+.escolha.ativo {
+  border-color: var(--cor-texto);
+  background-color: var(--cor-texto);
+  color: var(--cor-fundo);
+}
+
+.escolha.ativo svg {
+  color: var(--cor-acento-vivo);
+}
+
+.escolha:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.detalhe-estante-rodape {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.mensagem-favoritos {
+  font-size: 13px;
+  color: var(--cor-texto-fraco);
+}

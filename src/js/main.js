@@ -11,16 +11,29 @@ function lerHash() {
     return { url, parametros: Object.fromEntries(new URLSearchParams(query)) };
 }
 
+// "#/detalhe/OL1003040W" vira caminho "#/detalhe" e id "OL1003040W"; só rotas com comId aceitam id
+function separarId(url) {
+    const [, caminho = url, id = null] = /^(#\/[^/]*)(?:\/([^/]+))?$/.exec(url) ?? [];
+    return { caminho, id };
+}
+
 async function renderizarPagina() {
     const { url, parametros } = lerHash();
-    const detalhe = /^#\/detalhe\/([^/]+)$/.exec(url);
-    const rota = mapaDeRotas.find(item => (item.url === url && item.url !== "#/detalhe") || (detalhe && item.url === "#/detalhe"));
-    if (detalhe) parametros.id = detalhe[1];
+    const { caminho, id } = separarId(url);
+    const rota = mapaDeRotas.find(item => item.url === caminho && Boolean(item.comId) === Boolean(id));
+    if (id) parametros.id = id;
 
-    Navbar(mapaDeRotas, url);
+    Navbar(mapaDeRotas, caminho);
+    window.scrollTo(0, 0);
     await (rota || NaoEncontrada).pagina(app, parametros);
     createIcons({ icons });
 }
+
+// o evento de erro da imagem não sobe pelo DOM, por isso a captura. Sem a <img> quebrada
+// (capa que não existe ou sem internet), aparece a capa desenhada que está atrás dela
+document.addEventListener("error", evento => {
+    if (evento.target.tagName === "IMG") evento.target.remove();
+}, true);
 
 window.addEventListener("DOMContentLoaded", renderizarPagina);
 window.addEventListener("hashchange", renderizarPagina);

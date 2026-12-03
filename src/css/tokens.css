@@ -1,16 +1,31 @@
+/* pastel neutro: sálvia nos botões e destaques; areia, azul-acinzentado e argila nas capas desenhadas.
+   Pastel não tem contraste para ser texto: texto e ícone de destaque usam a sálvia escura,
+   e o que vai em cima do pastel é a tinta */
 :root {
-  --cor-fundo: #f8f5ee;
+  --cor-fundo: #f6f5f2;
   --cor-superficie: #ffffff;
-  --cor-texto: #242d27;
-  --cor-texto-fraco: #505d53;
-  --cor-texto-sobre-acento: #ffffff;
-  --cor-borda: #d5ddd2;
-  --cor-neutro: #e8e9df;
-  --cor-acento: #276749;
-  --cor-acento-claro: #e8f3e9;
-  --cor-acento-medio: #cce5d2;
-  --cor-acento-escuro: #20563d;
-  --cor-acento-profundo: #183f2d;
-  --cor-ambar: #b57412;
-  --cor-ambar-medio: #fff0d2;
+  --cor-texto: #1e1f1c;
+  --cor-texto-fraco: #5e5f5a;
+  --cor-texto-sobre-acento: #1e1f1c;
+  --cor-texto-sobre-escuro: #c6c4bd;
+  --cor-borda: #e3e1dc;
+  --cor-neutro: #ecebe6;
+
+  --cor-acento: #bfcfbb;
+  --cor-acento-claro: #edf2eb;
+  --cor-acento-medio: #dde6d9;
+  --cor-acento-escuro: #3d5a42;
+  --cor-acento-profundo: #1e1f1c;
+  --cor-acento-vivo: #ecd9a8;
+
+  --cor-ambar: #8a5a00;
+  --cor-ambar-medio: #fbf0cf;
+  --cor-mostarda: #e6c972;
+  --cor-argila: #dcc3ae;
+  --cor-azul-cinza: #bccbdb;
+
+  --cor-sombra: rgba(30, 31, 28, 0.1);
+  --cor-sombra-forte: rgba(30, 31, 28, 0.22);
+  --cor-esqueleto: #ecebe6;
+  --cor-esqueleto-brilho: #f6f5f2;
 }

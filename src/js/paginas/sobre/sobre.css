@@ -1,19 +1,89 @@
+.sobre-topo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 30px var(--espaco) 20px;
+  text-align: center;
+}
+
+/* largura em % da tela (regra L2) */
+.sobre-logo {
+  width: 22%;
+  margin-bottom: 10px;
+  border-radius: 18%;
+}
+
+.sobre-topo .titulo-tela {
+  font-size: 30px;
+  font-weight: 900;
+  font-stretch: 125%;
+}
+
 .sobre {
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  padding-top: 8px;
-  font-size: 14px;
+  gap: 30px;
+  font-size: 14.5px;
 }
 
-.sobre h2 {
-  margin-top: 10px;
-  font-size: 17px;
+.sobre .botao {
+  align-self: flex-start;
 }
 
-.sobre a {
-  color: var(--cor-acento-escuro);
-  font-weight: 600;
+.sobre-links {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.sobre-links a {
+  font-weight: 700;
+  color: var(--cor-texto);
   text-decoration: underline;
+  text-decoration-color: var(--cor-acento);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
   overflow-wrap: anywhere;
+}
+
+.sobre-numeros {
+  display: flex;
+  gap: 6px;
+}
+
+.sobre-numero {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px 4px;
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-bloco);
+  background-color: var(--cor-fundo);
+  text-align: center;
+}
+
+.sobre-numero strong {
+  font-family: var(--fonte-titulo);
+  font-size: 26px;
+  font-weight: 900;
+  font-stretch: 125%;
+  color: var(--cor-acento-escuro);
+}
+
+.sobre-numero span {
+  font-family: var(--fonte-meta);
+  font-size: 10.5px;
+  line-height: 1.25;
+  color: var(--cor-texto-fraco);
+}
+
+.sobre-creditos {
+  padding: 4px 0 12px;
+  font-family: var(--fonte-meta);
+  font-size: 11px;
+  text-align: center;
+  color: var(--cor-texto-fraco);
 }

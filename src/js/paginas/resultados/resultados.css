@@ -1,19 +1,63 @@
+.modos-busca {
+  display: flex;
+  gap: 6px;
+  padding: 0 var(--espaco) 14px;
+}
+
+.modos-busca .chip {
+  padding: 6px 14px;
+}
+
+.barra-resultados {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 0 var(--espaco) 14px;
+}
+
 .filtro-capa {
   display: flex;
   align-items: center;
   gap: 8px;
-  padding: 0 var(--espaco) 14px;
   font-size: 13px;
+  font-weight: 600;
   color: var(--cor-texto);
   cursor: pointer;
 }
 
 .filtro-capa input {
-  accent-color: var(--cor-acento);
+  accent-color: var(--cor-acento-escuro);
 }
 
-.lista-livros {
+.alternar-vista {
+  display: flex;
+  gap: 6px;
+}
+
+.alternar-vista .chip {
+  display: flex;
+  padding: 7px 10px;
+}
+
+.alternar-vista svg {
+  width: 1.25em;
+  height: 1.25em;
+}
+
+.mais-resultados {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  align-items: center;
+  gap: 8px;
+  padding: 18px 0 8px;
+}
+
+.mais-resultados:empty {
+  display: none;
+}
+
+.fim-da-lista {
+  font-size: 12.5px;
+  color: var(--cor-texto-fraco);
 }

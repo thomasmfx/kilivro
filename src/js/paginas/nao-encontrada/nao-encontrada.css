@@ -1,0 +1,33 @@
+.nao-encontrada {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 40px var(--espaco);
+  text-align: center;
+}
+
+.nao-encontrada-icone {
+  display: flex;
+  margin-bottom: 8px;
+  padding: 22px;
+  border-radius: 50%;
+  background-color: var(--cor-acento-claro);
+  font-size: 22px;
+  color: var(--cor-acento-escuro);
+}
+
+.nao-encontrada-icone svg {
+  width: 2.4em;
+  height: 2.4em;
+}
+
+.nao-encontrada-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 14px;
+}

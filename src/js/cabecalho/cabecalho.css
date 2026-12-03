@@ -1,8 +1,8 @@
 .cabecalho {
   display: flex;
   align-items: center;
-  gap: 12px;
-  padding: 18px var(--espaco) 14px;
+  gap: 10px;
+  padding: 16px var(--espaco) 12px;
 }
 
 .botao-redondo {
@@ -12,8 +12,8 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  border: none;
-  border-radius: 50%;
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-controle);
   background-color: var(--cor-superficie);
   color: var(--cor-texto);
   font-size: 18px;
@@ -22,28 +22,48 @@
   cursor: pointer;
 }
 
+.botao-redondo svg {
+  width: 1.1em;
+  height: 1.1em;
+}
+
 .botao-redondo:hover {
-  background-color: var(--cor-acento-medio);
+  border-color: var(--cor-texto);
 }
 
 .campo-busca {
   flex: 1;
+  min-width: 0;
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   padding: 11px 14px;
   border: 1px solid var(--cor-borda);
   border-radius: var(--raio-controle);
   background-color: var(--cor-superficie);
+  color: var(--cor-texto-fraco);
+  cursor: text;
 }
 
+.campo-busca:focus-within {
+  border-color: var(--cor-texto);
+  box-shadow: 0 0 0 2px var(--cor-acento-medio);
+}
+
+.campo-busca svg {
+  width: 1.1em;
+  height: 1.1em;
+}
+
+/* min-width: 0 porque o <input> tem largura mínima própria e estouraria a linha a 360 px */
 #busca-input {
   flex: 1;
+  min-width: 0;
   border: none;
   outline: none;
   background: none;
   font: inherit;
-  font-size: 14px;
+  font-size: 15px;
   color: var(--cor-texto);
 }
 

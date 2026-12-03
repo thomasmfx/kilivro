@@ -1,6 +1,103 @@
-.inicio { display: flex; flex-direction: column; gap: 24px; padding-top: 20px; }
-.inicio > p { font-size: 20px; font-family: var(--fonte-titulo); }
-.formulario-busca { display: flex; flex-direction: column; gap: 10px; }
-.formulario-busca label { font-weight: 600; }
-.formulario-busca input { padding: 12px; border: 1px solid var(--cor-borda); border-radius: var(--raio-controle); background: var(--cor-superficie); color: var(--cor-texto); }
-.formulario-busca button { padding: 12px; border: 0; border-radius: var(--raio-controle); background: var(--cor-acento); color: var(--cor-texto-sobre-acento); font-weight: 700; cursor: pointer; }
+/* bloco de tinta no topo: a pergunta do app em letra larga, com o "agora?" em areia */
+.inicio-topo {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 34px var(--espaco) 28px;
+  border-radius: 0 0 var(--raio-container) var(--raio-container);
+  background-color: var(--cor-acento-profundo);
+  color: var(--cor-fundo);
+}
+
+.inicio-pergunta {
+  font-size: 38px;
+  font-weight: 900;
+  font-stretch: 125%;
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+}
+
+.inicio-pergunta em {
+  font-style: normal;
+  color: var(--cor-acento-vivo);
+}
+
+.inicio-apoio {
+  font-size: 15px;
+  color: var(--cor-texto-sobre-escuro);
+}
+
+.inicio-busca {
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+  padding: 4px 4px 4px 14px;
+  border-radius: var(--raio-controle);
+  background-color: var(--cor-superficie);
+}
+
+.inicio-busca:focus-within {
+  box-shadow: 0 0 0 3px var(--cor-acento-vivo);
+}
+
+/* min-width: 0 porque o <input> tem largura mínima própria e estouraria a linha a 360 px */
+.inicio-busca input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: none;
+  font-size: 15px;
+  color: var(--cor-texto);
+}
+
+.inicio-buscar {
+  display: flex;
+  padding: 11px;
+  border: none;
+  border-radius: var(--raio-controle);
+  background-color: var(--cor-acento);
+  color: var(--cor-texto-sobre-acento);
+  cursor: pointer;
+}
+
+.inicio-buscar:hover {
+  background-color: var(--cor-acento-medio);
+}
+
+.inicio-buscar svg {
+  width: 1.2em;
+  height: 1.2em;
+}
+
+.botao-surpresa {
+  margin-top: 4px;
+  border-color: var(--cor-fundo);
+  background-color: transparent;
+  color: var(--cor-fundo);
+}
+
+.botao-surpresa svg {
+  color: var(--cor-acento-vivo);
+}
+
+.botao-surpresa:hover {
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+}
+
+.inicio-aviso-surpresa {
+  font-size: 13px;
+  color: var(--cor-acento-vivo);
+}
+
+.inicio-aviso-surpresa:empty {
+  display: none;
+}
+
+.inicio-ultima-secao {
+  padding-bottom: 28px;
+}

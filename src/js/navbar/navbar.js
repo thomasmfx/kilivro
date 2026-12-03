@@ -13,7 +13,7 @@ function Navbar(rotas, atual) {
                         href="${rota.url}"
                         ${ativo ? 'aria-current="page"' : ""}
                     >
-                        <i data-lucide="${rota.icon}"></i>
+                        <span class="item-icone"><i data-lucide="${rota.icon}"></i></span>
                         ${rota.label}
                     </a>
                 </li>

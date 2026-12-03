@@ -19,17 +19,19 @@ body {
 
 .faixa-titulo {
   padding: 0 var(--espaco) 12px;
-  border-bottom: var(--regua) solid var(--cor-borda);
+  border-bottom: var(--regua) solid var(--cor-texto);
 }
 
 .titulo-tela {
   margin: 0;
-  font-size: 23px;
+  font-size: 26px;
 }
 
 .subtitulo {
-  margin: 4px 0 0;
-  font-size: 12px;
+  margin: 6px 0 0;
+  font-family: var(--fonte-meta);
+  font-size: 11.5px;
+  font-weight: 500;
   color: var(--cor-texto-fraco);
 }
 

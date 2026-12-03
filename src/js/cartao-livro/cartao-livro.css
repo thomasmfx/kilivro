@@ -1,36 +1,84 @@
-.cartao-livro a {
+/* capa: altura pela proporção e largura dada por quem usa (regra L2: nada de medida fixa) */
+.capa {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 2 / 3;
+  display: flex;
+  align-items: flex-end;
+  padding: 12% 10% 14% 14%;
+  border-left: 4px solid var(--cor-sombra-forte);
+  border-radius: 4px var(--raio-bloco) var(--raio-bloco) 4px;
+  box-shadow: 0 4px 10px var(--cor-sombra);
+}
+
+.capa img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* capa desenhada: título em caixa alta, largo e pesado, como livro de bolso */
+.capa-titulo {
+  display: -webkit-box;
+  -webkit-line-clamp: 5;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  font-family: var(--fonte-titulo);
+  font-size: 9.5px;
+  font-weight: 800;
+  font-stretch: 112%;
+  line-height: 1.05;
+  text-transform: uppercase;
+  overflow-wrap: anywhere;
+}
+
+.capa-tom-0 {
+  background-color: var(--cor-acento-profundo);
+  color: var(--cor-fundo);
+}
+
+.capa-tom-1 {
+  background-color: var(--cor-azul-cinza);
+  color: var(--cor-texto);
+}
+
+.capa-tom-2 {
+  background-color: var(--cor-acento);
+  color: var(--cor-texto-sobre-acento);
+}
+
+.capa-tom-3 {
+  background-color: var(--cor-argila);
+  color: var(--cor-texto);
+}
+
+.lista-livros {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cartao-livro a,
+.cartao-esqueleto {
   display: flex;
   align-items: flex-start;
   gap: var(--espaco);
-  padding: var(--espaco);
+  padding: 12px;
+  border: 1px solid var(--cor-borda);
   border-radius: var(--raio-container);
   background-color: var(--cor-superficie);
 }
 
 .cartao-livro a:hover {
-  background-color: var(--cor-acento-claro);
+  border-color: var(--cor-texto);
 }
 
-/* largura em % e altura pela proporção: a capa acompanha a tela sem medida fixa (regra L2).
-   min-width: 0 porque, sem ele, a <img> não encolhe abaixo da largura original do arquivo */
+/* min-width: 0 porque, sem ele, a capa não encolhe abaixo da largura original da imagem */
 .cartao-livro .capa {
   flex: 0 0 22%;
   min-width: 0;
-  aspect-ratio: 2 / 3;
-  object-fit: cover;
-  border-radius: var(--raio-bloco);
-  background-color: var(--cor-neutro);
-}
-
-.cartao-livro .sem-capa {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  font-size: 9px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--cor-texto-fraco);
 }
 
 .cartao-livro .dados {
@@ -38,19 +86,54 @@
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 5px;
+  align-items: flex-start;
+  gap: 4px;
+  padding-top: 2px;
 }
 
 .cartao-livro .nome {
   margin: 0;
-  font-family: var(--fonte-texto);
-  font-size: 14px;
-  font-weight: 700;
-  line-height: 1.25;
+  font-size: 16px;
+  font-stretch: 108%;
+  line-height: 1.15;
 }
 
 .cartao-livro .meta {
   margin: 0;
-  font-size: 11.5px;
+  font-size: 13px;
   color: var(--cor-texto-fraco);
+}
+
+.nota {
+  margin-left: 4px;
+  font-family: var(--fonte-meta);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--cor-ambar);
+  white-space: nowrap;
+}
+
+.texto-carregando {
+  padding: 4px 0 12px;
+  font-family: var(--fonte-meta);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--cor-texto-fraco);
+}
+
+.cartao-esqueleto .dados {
+  gap: 10px;
+  padding-top: 6px;
+}
+
+.linha-esqueleto {
+  align-self: stretch;
+  padding: 7px 0;
+}
+
+.linha-esqueleto.linha-curta {
+  align-self: flex-start;
+  padding: 5px 30%;
 }

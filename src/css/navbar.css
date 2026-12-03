@@ -5,14 +5,14 @@
   position: sticky;
   bottom: 0;
   z-index: 1;
-  padding: 12px 20px 22px;
+  padding: 0 8px 14px;
   background-color: var(--cor-superficie);
-  border-top: var(--regua) solid var(--cor-borda);
+  border-top: 1px solid var(--cor-borda);
 }
 
 #navbar .menu ul {
   display: flex;
-  align-items: center;
+  align-items: stretch;
   justify-content: space-between;
 }
 
@@ -24,9 +24,19 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 2px;
+  gap: 3px;
+  padding-top: 8px;
   font-size: 11.5px;
+  font-weight: 600;
   color: var(--cor-texto-fraco);
+}
+
+/* o item ativo ganha uma cápsula de cor atrás do ícone */
+#navbar .item-icone {
+  display: flex;
+  padding: 4px 18px;
+  border-radius: 999px;
+  transition: background-color 0.15s ease;
 }
 
 #navbar .item svg {
@@ -35,6 +45,11 @@
 }
 
 #navbar .item.ativo {
-  color: var(--cor-acento-escuro);
+  color: var(--cor-texto);
   font-weight: 700;
+}
+
+#navbar .item.ativo .item-icone {
+  background-color: var(--cor-acento-claro);
+  color: var(--cor-acento-escuro);
 }

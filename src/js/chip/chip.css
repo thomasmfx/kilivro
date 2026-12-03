@@ -2,33 +2,33 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
   padding: 14px var(--espaco);
 }
 
 .chip {
-  padding: 7px 15px;
+  padding: 7px 13px;
   border: 1px solid var(--cor-borda);
   border-radius: var(--raio-controle);
   background-color: var(--cor-superficie);
   font-family: var(--fonte-texto);
-  font-size: 12.5px;
+  font-size: 13px;
+  font-weight: 600;
   color: var(--cor-texto);
   cursor: pointer;
 }
 
 .chip:hover {
-  border-color: var(--cor-acento);
+  border-color: var(--cor-texto);
 }
 
 .chip:focus-visible {
-  outline: 2px solid var(--cor-acento);
+  outline: 2px solid var(--cor-acento-escuro);
   outline-offset: 2px;
 }
 
 .chip.ativo {
-  background-color: var(--cor-acento);
-  border-color: var(--cor-acento);
-  color: var(--cor-texto-sobre-acento);
-  font-weight: 600;
+  border-color: var(--cor-texto);
+  background-color: var(--cor-texto);
+  color: var(--cor-fundo);
 }

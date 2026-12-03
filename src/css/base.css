@@ -1,15 +1,19 @@
-@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Figtree:wght@400;600;700&display=swap");
+/* as fontes vêm do node_modules e entram no build: funcionam sem internet e dentro do APK */
+@import "@fontsource-variable/archivo/wdth.css";
+@import "@fontsource/ibm-plex-mono/500.css";
+@import "@fontsource/ibm-plex-mono/600.css";
 
 :root {
-  --fonte-titulo: "Bricolage Grotesque", "Figtree", system-ui, sans-serif;
-  --fonte-texto: "Figtree", system-ui, sans-serif;
+  --fonte-titulo: "Archivo Variable", "Arial Narrow", system-ui, sans-serif;
+  --fonte-texto: "Archivo Variable", system-ui, sans-serif;
+  --fonte-meta: "IBM Plex Mono", ui-monospace, monospace;
 
-  --raio-container: 12px;
-  --raio-bloco: 10px;
-  --raio-controle: 9px;
-  --raio-etiqueta: 6px;
+  --raio-container: 20px;
+  --raio-bloco: 12px;
+  --raio-controle: 14px;
+  --raio-etiqueta: 8px;
   --regua: 2px;
-  --espaco: 14px;
+  --espaco: 16px;
   --largura-tela: 420px;
 }
 
@@ -21,16 +25,22 @@ body {
   color: var(--cor-texto);
 }
 
+/* títulos largos e pesados, como lombada de livro de bolso: o eixo de largura do Archivo vai a 125% */
 h1,
 h2,
 h3 {
   font-family: var(--fonte-titulo);
-  font-weight: 700;
-  line-height: 1.15;
-  letter-spacing: -0.03em;
+  font-weight: 800;
+  font-stretch: 115%;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
 }
 
 img {
   display: block;
   max-width: 100%;
+}
+
+::selection {
+  background-color: var(--cor-acento-medio);
 }
