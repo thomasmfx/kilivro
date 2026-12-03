@@ -60,13 +60,3 @@ export function procurarLivroGuardado(id) {
     }
     return null;
 }
-
-export function contarBuscasGuardadas() {
-    return chavesDasBuscas().length;
-}
-
-export function apagarBuscas() {
-    Object.keys(localStorage)
-        .filter(chave => chave.startsWith(PREFIXO_DO_APP))
-        .forEach(chave => localStorage.removeItem(chave));
-}

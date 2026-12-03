@@ -27,10 +27,6 @@
   font-size: 14.5px;
 }
 
-.sobre .botao {
-  align-self: flex-start;
-}
-
 .sobre-links {
   display: flex;
   flex-direction: column;
@@ -45,39 +41,6 @@
   text-decoration-thickness: 2px;
   text-underline-offset: 4px;
   overflow-wrap: anywhere;
-}
-
-.sobre-numeros {
-  display: flex;
-  gap: 6px;
-}
-
-.sobre-numero {
-  flex: 1;
-  min-width: 0;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  padding: 10px 4px;
-  border: 1px solid var(--cor-borda);
-  border-radius: var(--raio-bloco);
-  background-color: var(--cor-fundo);
-  text-align: center;
-}
-
-.sobre-numero strong {
-  font-family: var(--fonte-titulo);
-  font-size: 26px;
-  font-weight: 900;
-  font-stretch: 125%;
-  color: var(--cor-acento-escuro);
-}
-
-.sobre-numero span {
-  font-family: var(--fonte-meta);
-  font-size: 10.5px;
-  line-height: 1.25;
-  color: var(--cor-texto-fraco);
 }
 
 .sobre-creditos {
